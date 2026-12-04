@@ -1,0 +1,35 @@
+AevumGuard — Third-Party Software Notices & License Attribution
+================================================================
+
+All core AevumGuard smart contracts (`contracts/src/`), Foundry unit/fuzz/invariant/fork
+tests (`contracts/test/`), deployment scripts (`contracts/script/`), security audit report,
+and Next.js web application (`web/src/`) were authored specifically for the QDay Aevum
+Builder Challenge #1 (Nov 16 – Dec 11, 2026) under the MIT License.
+
+This project incorporates and depends on the following permissive open-source libraries,
+whose original license texts are preserved intact in their respective directories:
+
+1. OpenZeppelin Contracts v5.1.0
+   - Repository: https://github.com/OpenZeppelin/openzeppelin-contracts
+   - License: MIT License (original LICENSE preserved at `contracts/lib/openzeppelin-contracts/LICENSE`)
+   - Usage: `IERC20`, `SafeERC20`, `Ownable`, `Ownable2Step`, `ReentrancyGuard`, `ERC20` (tests)
+
+2. Foundry forge-std v1.9.6
+   - Repository: https://github.com/foundry-rs/forge-std
+   - License: Dual MIT / Apache-2.0 (original `LICENSE-MIT` and `LICENSE-APACHE` preserved at `contracts/lib/forge-std/`)
+   - Usage: Foundry `Test`, `StdInvariant`, and `Script` harnesses
+
+3. Next.js 15 & React 19
+   - Repositories: https://github.com/vercel/next.js | https://github.com/facebook/react
+   - License: MIT License
+   - Usage: Web dashboard framework and UI rendering (`web/`)
+
+4. viem v2
+   - Repository: https://github.com/wevm/viem
+   - License: MIT License
+   - Usage: QDay Aevum Testnet (Chain ID 44005) RPC client, EIP-3085 wallet adapter, and ABI custom-error encoding/decoding
+
+5. Tailwind CSS v3 & Lucide React
+   - Repositories: https://github.com/tailwindlabs/tailwindcss | https://github.com/lucide-icons/lucide
+   - License: MIT License (Tailwind CSS) · ISC License (Lucide React)
+   - Usage: Responsive dark-fintech styling and vector iconography

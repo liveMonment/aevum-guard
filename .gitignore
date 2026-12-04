@@ -1,0 +1,23 @@
+# Environment & secrets (NEVER commit private keys)
+.env
+.env.*
+!.env.example
+
+# Foundry build & broadcast artifacts
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+contracts/lcov.info
+
+# Next.js / Node / Vercel
+web/node_modules/
+web/.next/
+web/out/
+web/next-env.d.ts
+web/.vercel/
+.vercel/
+*.tsbuildinfo
+
+# OS / Editor
+.DS_Store
+Thumbs.db

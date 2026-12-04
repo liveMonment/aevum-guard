@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #050810;
+    color: #e2e8f0;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -15%, rgba(56, 189, 248, 0.12), transparent),
+      radial-gradient(ellipse 50% 40% at 90% 10%, rgba(16, 185, 129, 0.08), transparent);
+    min-height: 100vh;
+  }
+}
+
+.glass-card {
+  background: linear-gradient(180deg, rgba(16, 24, 41, 0.88) 0%, rgba(9, 15, 29, 0.94) 100%);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  box-shadow: 0 12px 32px -16px rgba(0, 0, 0, 0.75);
+}
+
+.glass-card-subtle {
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+}
