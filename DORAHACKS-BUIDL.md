@@ -59,9 +59,9 @@ Autonomous AI agents are rapidly taking over cloud procurement, contractor invoi
 
 ## Links & Checklist (Populate Contract Addresses After Testnet Broadcast)
 - **Public GitHub Repo (MIT License):** `https://github.com/liveMonment/aevum-guard`
-- **Live Vercel Web App:** `<DEPLOYING_NOW>`
+- **Live Vercel Web App (Verified HTTP 200):** `https://aevum-guard-ten.vercel.app`
 - **Owner / Payout EVM Address:** `0xd29dd4659b19fbf1db15bfa1d61f825c43eeefb6`
-- **Official QDay Aevum Faucet:** `https://faucet.qday.info/en` (`https://qday.io/build`)
+- **Official QDay Aevum Faucet:** `https://faucet.qday.info/en` (Discord backup: `https://discord.gg/bYPhjmrSfK` `#faucet` `/faucet <address>`)
 - **Deployed `AgentSpendingVault` (Chain `44005`):** `<PASTE_VAULT_ADDRESS_AFTER_FAUCET_DEPLOY>` (`https://explorer-test.qday.info/address/<VAULT>`)
 - **Deployed `MilestoneInvoiceEscrow` (Chain `44005`):** `<PASTE_ESCROW_ADDRESS_AFTER_FAUCET_DEPLOY>` (`https://explorer-test.qday.info/address/<ESCROW>`)
 - **Verified Live `tUSD8` Contract:** `0x456569838f1d43009A91ebA4263147Afd7233483`

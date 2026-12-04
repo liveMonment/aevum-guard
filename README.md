@@ -1,7 +1,8 @@
 # AevumGuard — Programmable `tUSD8` Invoice Escrow & Scoped AI-Agent Spending Vault
 
 > **Built for QDay Aevum Builder Challenge #1** · **Tracks:** Native AI Assistants · Invoice Payments · Confirmation of Payee  
-> **Network:** QDay Aevum Testnet (`Chain ID 44005` / `0xABE5`) · **Settlement Asset:** `tUSD8` (`0x456569838f1d43009A91ebA4263147Afd7233483`, 6-dec FiatTokenV2 proxy) · **License:** MIT
+> **Live Demo Console:** [https://aevum-guard-ten.vercel.app](https://aevum-guard-ten.vercel.app) · **Source Repo:** [https://github.com/liveMonment/aevum-guard](https://github.com/liveMonment/aevum-guard)  
+> **Network:** QDay Aevum Testnet (`Chain ID 44005` / `0xABE5`) · **Settlement Asset:** `tUSD8` (`0x456569838f1d43009A91ebA4263147Afd7233483`, 6-dec FiatTokenV2 proxy) · **Owner Reference:** `0xd29dd4659b19fbf1db15bfa1d61f825c43eeefb6` · **License:** MIT
 
 AevumGuard delivers one complete, hardened, end-to-end stablecoin payment workflow for the agentic economy: **a human treasury owner retains non-custodial ownership of `tUSD8` while granting mathematically bounded spending mandates to AI agents**, paired with **deterministic multi-milestone `tUSD8` invoice escrow** featuring Confirmation-of-Payee enforcement, permissionless deadline auto-refunds, and zero-extraction neutral dispute resolution.
 
